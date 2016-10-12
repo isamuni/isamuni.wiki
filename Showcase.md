@@ -1,1 +1,1 @@
-![Community Feed](/media/feed-screencast.gif)
+![Community Feed](blob/master/media/feed-screencast.gif)
