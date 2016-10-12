@@ -1,1 +1,3 @@
-![Community Feed](../blob/master/media/feed-screencast.gif)
+## Feed
+
+![Feed](https://github.com/sic2/isamuni/blob/master/media/feed-screencast.gif)
