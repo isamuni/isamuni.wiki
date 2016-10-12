@@ -1,0 +1,1 @@
+![Community Feed](/media/feed-screencast.gif)
