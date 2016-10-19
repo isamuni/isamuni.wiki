@@ -1,4 +1,4 @@
-## Beta testing
+## Alpha testing
 
 We hope to reach this milestone as soon as possible. The idea is to have a first instance of **isamuni** up and running on a test server, send the link to a few people and get feedback over two weeks.
 
@@ -10,7 +10,7 @@ Things to do/improve before getting to this stage:
 + Basic search
 + Better handling of events
 
-## First rolling out
+## First rolling out - Beta version
 
 This will be the most important step in deliverying **isamuni**. We will share **isamuni** privately and let users share the link. No massive spam.
 
