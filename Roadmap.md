@@ -32,3 +32,6 @@ The platform is under MIT license and everyone is encouraged to propose and make
 The following are just some ideas and most probably subject to changes:
 + Search over posts should be enabled
 + Users should be able to get all data related to them via API
++ Feed will show posts from multiple sources
++ New layout for users and pages
++ New and simpler home page
