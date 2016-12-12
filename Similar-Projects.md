@@ -1,0 +1,2 @@
+- Indigeni Digitali (Sicilia) - http://startup.indigenidigitali.com/elenco/regione/Sicilia
+- Scottish Tech Map - https://docs.google.com/spreadsheets/d/1dAWR1pabLYIMMuZs5noi7OIOV-g8fzTl-FdzVXVYoCU/edit?pref=2&pli=1#gid=0
